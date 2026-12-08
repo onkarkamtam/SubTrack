@@ -1,0 +1,12 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<div class="user-box">
+    <div class="user-avatar"><c:out value="${currentUser.initial}"/></div>
+    <div class="user-meta">
+        <strong><c:out value="${currentUser.fullName}"/></strong>
+        <span><c:out value="${currentUser.email}"/></span>
+    </div>
+</div>
+<form method="post" action="/logout" class="logout-form">
+    <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}">
+    <button type="submit" class="side-link logout-btn">⎋ &nbsp; Sign out</button>
+</form>

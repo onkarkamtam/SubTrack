@@ -1,0 +1,219 @@
+═══════════════════════════════════════════════════════════════
+   SUBTRACK - EXACT COMMANDS FOR GITHUB UPLOAD
+═══════════════════════════════════════════════════════════════
+
+BEFORE YOU START:
+-----------------
+1. ✅ Set environment variables in IntelliJ:
+   Run > Edit Configurations > Environment variables
+   Add: DB_USERNAME=root;DB_PASSWORD=your_mysql_password
+
+2. ✅ Test application locally:
+   - Start MySQL Server
+   - Run SubTrackApplication
+   - Verify it starts successfully
+   - Test registration and login at http://localhost:9090
+
+3. ✅ Create empty GitHub repository:
+   - Go to GitHub.com
+   - Click "+" > "New repository"
+   - Name: SubTrack (or your choice)
+   - Choose Public or Private
+   - DO NOT initialize with README
+   - Click "Create repository"
+
+═══════════════════════════════════════════════════════════════
+   STEP-BY-STEP COMMANDS
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Open Terminal in Project Directory
+-------------------------------------------
+In IntelliJ IDEA:
+- Click "Terminal" at bottom of window
+OR
+In Windows Command Prompt:
+- cd "c:\Users\lenovo\Downloads\SubTrack_Fixed\SubTrack_Final_Project"
+
+
+STEP 2: Initialize Git
+-----------------------
+Execute this command:
+
+git init
+
+Expected output: "Initialized empty Git repository..."
+
+
+STEP 3: Stage All Files
+------------------------
+Execute this command:
+
+git add .
+
+This stages all files except those in .gitignore
+
+
+STEP 4: IMPORTANT - Verify What Will Be Committed
+-------------------------------------------------
+Execute this command:
+
+git status
+
+REVIEW THE OUTPUT CAREFULLY!
+
+✅ You SHOULD see:
+   - .gitignore
+   - .env.example
+   - README.md
+   - pom.xml
+   - src/ folder
+   - SQL files
+   - Other source files
+
+❌ You should NOT see:
+   - .env (if you created one)
+   - target/
+   - .idea/
+   - Any .log files
+
+If you see .env or other sensitive files:
+   git reset
+   Then fix the issue and repeat git add .
+
+
+STEP 5: Create First Commit
+----------------------------
+Execute this command:
+
+git commit -m "Initial commit: SubTrack subscription management system"
+
+Expected output: "XX files changed, XXXX insertions(+)"
+
+
+STEP 6: Rename Branch to Main
+------------------------------
+Execute this command:
+
+git branch -M main
+
+
+STEP 7: Add GitHub Remote
+--------------------------
+⚠️ IMPORTANT: Replace YOUR-USERNAME and YOUR-REPO-NAME
+
+Execute this command (after replacing values):
+
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+
+EXAMPLE (don't copy this, use your values):
+git remote add origin https://github.com/johnsmith/SubTrack.git
+
+
+STEP 8: Verify Remote
+----------------------
+Execute this command:
+
+git remote -v
+
+You should see your GitHub repository URL twice (fetch and push)
+
+
+STEP 9: Push to GitHub
+-----------------------
+Execute this command:
+
+git push -u origin main
+
+You'll be prompted for:
+- Username: Your GitHub username
+- Password: Your Personal Access Token (NOT your GitHub password)
+
+If you don't have a token:
+1. GitHub > Settings > Developer settings
+2. Personal access tokens > Tokens (classic)
+3. Generate new token (classic)
+4. Select scope: repo
+5. Copy token and use as password
+
+
+STEP 10: Verify Upload
+-----------------------
+1. Go to your GitHub repository in browser
+2. Refresh the page
+3. Verify files are present
+4. Check README.md displays correctly
+5. Ensure .env is NOT present
+6. Ensure target/ is NOT present
+
+═══════════════════════════════════════════════════════════════
+   QUICK REFERENCE - ALL COMMANDS IN ORDER
+═══════════════════════════════════════════════════════════════
+
+cd "c:\Users\lenovo\Downloads\SubTrack_Fixed\SubTrack_Final_Project"
+git init
+git add .
+git status
+git commit -m "Initial commit: SubTrack subscription management system"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+git remote -v
+git push -u origin main
+
+═══════════════════════════════════════════════════════════════
+   TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+Problem: "Support for password authentication was removed"
+Solution: Use Personal Access Token instead of password
+
+Problem: ".env appears in git status"
+Solution: git reset .env
+         Verify .gitignore contains .env
+         Run git add . again
+
+Problem: "failed to push"
+Solution: Ensure GitHub repo is empty (no README initialized)
+
+Problem: "Permission denied"
+Solution: Use HTTPS URL (not SSH) as shown above
+
+═══════════════════════════════════════════════════════════════
+   AFTER SUCCESSFUL UPLOAD
+═══════════════════════════════════════════════════════════════
+
+1. Add topics to your repository:
+   spring-boot, java, mysql, spring-security, spring-mvc,
+   jsp, subscription-management, spring-data-jpa, hibernate
+
+2. Update repository description:
+   "Smart subscription management system built with Spring Boot,
+    Spring Security, and MySQL"
+
+3. Add link to your resume/portfolio
+
+4. Share on LinkedIn
+
+═══════════════════════════════════════════════════════════════
+   SECURITY REMINDER
+═══════════════════════════════════════════════════════════════
+
+✅ No hardcoded passwords in source code
+✅ Environment variables configured
+✅ .gitignore excludes sensitive files
+✅ .env will never be committed
+✅ Safe for public upload
+
+═══════════════════════════════════════════════════════════════
+   SUCCESS!
+═══════════════════════════════════════════════════════════════
+
+Your repository URL:
+https://github.com/YOUR-USERNAME/YOUR-REPO-NAME
+
+Share this with:
+- Recruiters and employers
+- Academic evaluators  
+- Portfolio viewers
+- LinkedIn connections
+
+═══════════════════════════════════════════════════════════════
