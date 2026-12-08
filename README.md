@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SubTrack – Smart Subscription Management System
 
 SubTrack is a comprehensive Java web application for managing recurring subscriptions, monitoring renewal dates, tracking spending by category, and maintaining payment history. Built with Spring Boot, Spring Security, and MySQL, it provides secure user authentication and per-user subscription management.
@@ -752,3 +753,7 @@ For questions or issues related to this project:
 **Last Updated**: January 2024  
 **Version**: 1.0.0  
 **Status**: Production Ready ✅
+=======
+# SubTrack
+Subscription Management System using Spring Boot, Spring MVC, JSP, JPA and MySQL.
+>>>>>>> 0065023d4961223120db1fbbc638278e9eb2eaf5
